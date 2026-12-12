@@ -41,3 +41,24 @@ Currently working on this project.
 Author
 
 Mustafa Siddiqui
+Project Screenshots
+
+1. EC2 Instance Running
+
+"EC2 Instance" (ec2-instance-running.png)
+
+2. Security Group Inbound Rules
+
+"Security Group" (security-group-inbound.png)
+
+3. SSH Connection using MobaXterm
+
+"SSH Connection" (ssh-connection.png)
+
+4. Apache Installation
+
+"Apache Installation" (apache-installation.png)
+
+5. Deployed Website
+
+"Deployed Website" (deployed-website.png)
